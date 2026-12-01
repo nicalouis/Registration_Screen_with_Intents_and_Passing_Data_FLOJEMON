@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Lifecycle_Counter_FLOJEMON"
+rootProject.name = "Lifecycle_Counter_and_Event_Registration_Screen_FLOJEMON"
 include(":app")
  
