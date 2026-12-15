@@ -10,7 +10,7 @@
         android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Event Registration"
+        android:text="Flojemon's Event Registration"
         android:textSize="24sp"
         android:textStyle="bold"/>
 
@@ -19,25 +19,32 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Student Email"
-        android:labelFor="@+id/etEmail"
+        android:labelFor="@+id/emailInput"
         android:layout_marginTop="20dp"/>
 
     <EditText
-        android:id="@+id/etEmail"
+        android:id="@+id/nameInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Full name"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/emailInput"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Enter your student email"
         android:inputType= "textEmailAddress" />
 
     <TextView
-        android:id="@+id/tvStatus"
+        android:id="@+id/statusText"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Status: Not registered"
         android:layout_marginTop="16dp" />
 
     <Button
-        android:id="@+id/btnRegister"
+        android:id="@+id/registerButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Register"
